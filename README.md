@@ -30,7 +30,7 @@ Compare Copula-DCC-GARCH with the best univariate model, and dynamic portfolio w
 ### 4.1. Data Collection
 
 - Daily adjusted closing prices retrieved from Yahoo Finance and converted to simple returns.
-- Prices saved in `price_snapshot.csv` so that the results can be reproduced.
+- Price series aligned on common trading dates and checked for missing values, duplicates and date order, giving 2,516 daily observations per stock.
 
 ### 4.2. Statistical Analysis
 
